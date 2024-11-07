@@ -1,5 +1,5 @@
 Open PS2 Loader bundle included several types of the same OPL version. These
-types come with more or fewer features included.
+types come with more or fewer features included and can be found (here)[https://github.com/ps2homebrew/open-ps2-loader/releases]
 
 | Type (can be a combination) | Description                                                                             |
 | --------------------------- | --------------------------------------------------------------------------------------- |
